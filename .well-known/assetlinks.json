@@ -1,1 +1,8 @@
-
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.jayantap970_collab.twa",
+        "sha256_cert_fingerprints": ["4A:95:0C:7F:2E:BD:A5:23:DE:1E:E1:9C:D7:EA:53:2A:14:E7:EE:8E:65:C5:A4:AD:C8:10:CF:73:C2:BD:84:03"]
+      }
+    }]
